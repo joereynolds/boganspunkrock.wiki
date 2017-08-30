@@ -10,3 +10,6 @@
 - If the migrations are a bit borked, you can 'correct' it with `php bin/console doctrine:migrations:version --add -all`
 
 Note that the above command doesn't correct anything. It just marks all migrations as ran.
+
+## Your credentials are incorrect (and other env related problems)
+- Make sure that you've supplied the value in parameters.yml.dist so it updates parameters.yml. Don't forget to put valid values in there afterwards. Flush the cache once you have done this.
