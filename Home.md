@@ -1,3 +1,13 @@
+# Running locally
+
+Start the local server
+```
+cd boganspunkrock/bogans
+php bin/console server:start
+```
+
+Now visit the url given to you in the console.
+
 # Troubleshooting
 
 ## Styles aren't applied correctly
