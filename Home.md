@@ -31,3 +31,7 @@ You need to run all the migrations, do this with:
 ```
 php bin/console doctrine:migrations:migrate
 ```
+
+## Connection refused on docker
+
+Try the above steps of running the migrations.
