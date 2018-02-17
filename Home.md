@@ -23,3 +23,11 @@ Note that the above command doesn't correct anything. It just marks all migratio
 
 ## Your credentials are incorrect (and other env related problems)
 - Make sure that you've supplied the value in parameters.yml.dist so it updates parameters.yml. Don't forget to put valid values in there afterwards. Flush the cache once you have done this.
+
+## The docker container doesn't have the tables it needs
+
+You need to run all the migrations, do this with:
+
+```
+php bin/console doctrine:migrations:migrate
+```
