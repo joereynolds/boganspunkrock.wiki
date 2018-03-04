@@ -35,3 +35,12 @@ php bin/console doctrine:migrations:migrate
 ## Connection refused on docker
 
 Try the above steps of running the migrations.
+
+## Works locally and with debugging on but not otherwise
+
+Clear the cache
+
+```
+php bin/console cache:clear --env=prod
+```
+
